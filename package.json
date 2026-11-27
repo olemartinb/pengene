@@ -1,0 +1,14 @@
+{
+  "name": "pengene",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@fontsource/fraunces": "^5.1.0",
+    "@fontsource/inter": "^5.1.0",
+    "wrangler": "^4.45.0"
+  }
+}
